@@ -8,6 +8,10 @@
       href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap"
       rel="stylesheet"
     />
+     <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
     <link rel="stylesheet" href="style.css" />
 </head>
 <body>
@@ -275,5 +279,14 @@
     <div id="backToTop" class="back-to-top">
       <i class="fa-solid fa-arrow-up"></i>
     </div>
+    <script src="script.js"></script>
+    <script>
+const form = document.querySelector(".contact-form");
+const msg = document.getElementById("successMsg");
+
+form.addEventListener("submit", function () {
+  msg.style.display = "block";
+});
+</script>
 </body>
 </html>
